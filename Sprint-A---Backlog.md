@@ -1,9 +1,10 @@
-StuddyBuddy Requirements & Specifications
-# System Requirements, effort, impact
+#StuddyBuddy Requirements & Specifications
+## Effort & Impact
 S: Small
 M: Medium
 L: Large
 
+## Requirements
 1. The Study App Software System shall allow the user to post their study session information, M, L
 
    > Study session information contains the following:
