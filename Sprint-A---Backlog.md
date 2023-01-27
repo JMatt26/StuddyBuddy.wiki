@@ -1,4 +1,4 @@
-#StuddyBuddy Requirements & Specifications
+# StuddyBuddy Requirements & Specifications
 ## Effort & Impact
 S: Small
 M: Medium
