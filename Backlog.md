@@ -4,7 +4,7 @@ S: Small<br>
 M: Medium<br>
 L: Large
 
-## Requirements
+## Requirements & Specifications
 1. The Study App Software System shall allow the user to post their study session information, M, L
 
    > Study session information contains the following:
