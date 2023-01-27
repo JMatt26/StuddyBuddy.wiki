@@ -8,7 +8,7 @@ It is recommended to follow these links by opening them in a new tab to use this
 * [Backlog](https://github.com/JMatt26/StuddyBuddy/wiki/Backlog)
 ### Sprint A
 * [Sprint A Backlog](https://github.com/JMatt26/StuddyBuddy/wiki/Sprint-A---Backlog)
-* [Issues]()
+* [Issues](https://github.com/JMatt26/StuddyBuddy/issues)
 
 
 
