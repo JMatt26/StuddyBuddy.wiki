@@ -7,7 +7,7 @@ It is recommended to follow these links by opening them in a new tab to use this
 ## Project Management
 * [Backlog](https://github.com/JMatt26/StuddyBuddy/wiki/Backlog)
 ### Sprint A
-* [Backlog]()
+* [Sprint A Backlog](https://github.com/JMatt26/StuddyBuddy/wiki/Sprint-A---Backlog)
 * [Issues]()
 
 
