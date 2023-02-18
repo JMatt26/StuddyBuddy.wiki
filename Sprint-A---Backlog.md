@@ -42,3 +42,5 @@ L: Large
 16. The Study App Software System shall mark a study session as ‘Full’ if it has reached its maximum capacity of participants S, L
 
 17. The Study App Software System shall allow users to log in using username (student ID) and password credentials, L, L 
+
+18. The Study App Software System shall display sessions by their categories to the user. S, L
