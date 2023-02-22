@@ -44,3 +44,5 @@ L: Large
 17. The Study App Software System shall allow users to log in using username (student ID) and password credentials, L, L 
 
 18. The Study App Software System shall display sessions by their categories to the user. S, L
+
+20. The Study App Software System shall display sessions by their location. S, M
