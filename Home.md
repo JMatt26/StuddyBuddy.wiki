@@ -13,5 +13,6 @@ It is recommended to follow these links by opening them in a new tab to use this
 
 ### Sprint B
 * [Sprint B Backlog](https://github.com/JMatt26/StuddyBuddy/wiki/Sprint-B-Backlog)
+* [Issues](https://github.com/JMatt26/StuddyBuddy/issues)
 
 
